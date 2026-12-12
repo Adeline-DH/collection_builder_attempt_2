@@ -1,15 +1,18 @@
 field,display_name,browse_link,external_link,dc_map,schema_map
 title,Title,,,DCTERMS.title,headline
-creator,Creator,,,DCTERMS.creator,creator
-date,Date Created,,,DCTERMS.date,dateCreated
-description,Description,,,DCTERMS.description,description
-subject,Subjects,true,,DCTERMS.subject,keywords
+contributor,Contributor,,,DCTERMS.contributor,contributor
+publication_date,Date Created,,,DCTERMS.date,dateCreated
+subject_headings,Subjects,true,,DCTERMS.subject,keywords
 location,Location,,,DCTERMS.coverage,contentLocation
-latitude,Latitude,,,,
-longitude,Longitude,,,,
-source,Source,,,,
+format,Format,,,DCTERMS.format,format
+original_medium,Original_Medium,,,DCTERMS.medium,medium
+notes,Notes,,,,,
+online_format,Online_Format,,,DCTERMS.format,format
+rightsstatement,Rights,,,DCTERMS.rights,license
+is_part_of,IsPartOf,,,DCTERMS.isPartOf,isPartOf
 identifier,Source Identifier,,,,
-type,Type,,,DCTERMS.type,
-format,Format,,,,encodingFormat
-language,Language,,,DCTERMS.language,
-rightsstatement,,,,DCTERMS.rights,license
+held_by,Repository,,,DCTERMS.relation,relation
+date_added_to_collection,Added_to_Collection,,,DCTERMS.date,dateSubmitted
+source,Source,,,DCTERMS.source,source
+image_url,Image_URL,,,,,
+
